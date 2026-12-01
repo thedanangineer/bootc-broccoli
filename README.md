@@ -46,6 +46,8 @@ Dec 1, 2026: Currently on the menu: an adjusted Cosmic desktop, based on the Ubl
       thunderbird
          
   
+Most of these have been removed because they are not consistent with Cosmic (ark, okular?) or are available as a flatpak or via distrobox. This is mainly a result of using the metapackage for Cosmic as a base for our bootc image.
+
 From the terminal flatpak and distrobox are available. You can easily install an appstore like Easyflatpak. I install my applications from the cli.
 
 ---------
