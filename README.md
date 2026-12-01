@@ -9,32 +9,44 @@ Veggies are good for you. Bootc is good for you.
 
 Hence bootc-broccoli, where I mix and stir-fry anything. 
 
-Nov 23, 2026: Currently on the menu: an adjusted KDE desktop, based on the Aurora:testing image.
+Dec 1, 2026: Currently on the menu: an adjusted Cosmic desktop, based on the Ublue base:main image.
 
 
 ### Added:
    
-      gwenview
-      krusader
+      @cosmic-desktop-environment
+      htop
+      distrobox
+      eza
+      fastfetch
       mc
-      okular
+      nnn
+      zoxide
       zsh
 
 ### Removed:
 
-      filelight
+      ark
+      cosmic-edit
+      cosmic-player
       firefox
-      input-remapper
-      kbd-layout-viewer5
-      kdebugsettings
-      kde-connect
-      kfind
-      ksystemlog
+      gnome-calculator
+      gnome-disk-utility
+      gnome-system-monitor
+      im-chooser
+      libreoffice-base
+      libreoffice-calc
+      libreoffice-impress
+      libreoffice-writer
+      nheko
+      nvtop
+      okular
+      rhythmbox
+      system-config-language
+      thunderbird
          
   
 From the terminal flatpak and distrobox are available. You can easily install an appstore like Easyflatpak. I install my applications from the cli.
-
-Make sure to run "ujust aurora-cli" after first login. It will install things like eza, zoxide and starship for you.
 
 ---------
 
