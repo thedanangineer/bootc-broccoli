@@ -23,6 +23,7 @@ dnf5 -y install okular
 # this removes packages from the install
 dnf5 -y remove filelight
 dnf5 -y remove firefox
+dnf5 -y remove input-remapper
 dnf5 -y remove kbd-layout-viewer5
 dnf5 -y remove kcharselect
 dnf5 -y remove kdebugsettings
@@ -30,6 +31,9 @@ dnf5 -y remove kde-connect
 dnf5 -y remove kfind
 dnf5 -y remove krfb
 dnf5 -y remove nvtop
+dnf5 -y remove firefox
+dnf5 -y remove partitionmanager
+
 
 # Use a COPR Example:
 #
