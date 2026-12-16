@@ -14,6 +14,7 @@ cp -avf "/ctx/system_files"/. /
 
 # this installs a package from fedora repos
 dnf5 -y install @cosmic-desktop-environment
+dnf5 -y install distrobox
 dnf5 -y install htop
 dnf5 -y install eza
 dnf5 -y install fastfetch
