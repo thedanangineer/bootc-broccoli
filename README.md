@@ -9,7 +9,7 @@ Veggies are good for you. Bootc is good for you.
 
 Hence bootc-broccoli, where I mix and stir-fry anything. 
 
-Dec 1, 2026: Currently on the menu: an adjusted Cosmic desktop, based on the fedora bootc:latest image.
+Dec 16, 2026: Currently on the menu: an adjusted Cosmic desktop, based on the fedora bootc:latest image.
 
 
 ### Added:
