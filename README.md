@@ -15,6 +15,7 @@ Dec 16, 2026: Currently on the menu: an adjusted Cosmic desktop, based on the fe
 ### Added:
    
       @cosmic-desktop-environment
+      distrobox
       htop
       eza
       fastfetch
