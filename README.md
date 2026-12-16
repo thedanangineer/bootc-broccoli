@@ -16,18 +16,16 @@ Dec 1, 2026: Currently on the menu: an adjusted Cosmic desktop, based on the Ubl
    
       @cosmic-desktop-environment
       htop
-      distrobox
       eza
       fastfetch
+      fzf
       mc
-      nnn
       zoxide
       zsh
 
 ### Removed:
 
       ark
-      cosmic-edit
       cosmic-player
       firefox
       gnome-calculator
