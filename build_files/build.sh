@@ -17,6 +17,9 @@ dnf5 -y install @cosmic-desktop-environment
 dnf5 -y install eza
 dnf5 -y install fastfetch
 dnf5 -y install fzf
+dnf5 -y install gvfs
+dnf5 -y install gvfs-fuse
+dnf5 -y install gvfs-smb
 dnf5 -y install mc
 dnf5 -y install zoxide
 dnf5 -y install zsh
